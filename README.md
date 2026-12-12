@@ -40,18 +40,6 @@ URL の末尾に `?review` を付けると、要確認の項目・非公開の�
 
 - 例：`http://localhost:5173/?review`
 
-## Wix画像のローカル化
-
-旧ポートフォリオ（Wix）の画像3点（除菌スプレーLP、オンライン研修LP、新商品訴求画像）は、
-現在 Wix の画像URLを直接参照しています。Wixサイトを削除すると表示されなくなるため、
-次の手順でローカルに保存することを推奨します。
-
-```bash
-./scripts/localize-wix-images.sh
-```
-
-実行後、`src/data/works.ts` の `WIX` の各URLを `/images/wix/spray-lp.png` などに書き換えてください。
-
 ## デプロイ（Vercel）
 
 既存プロジェクトとは別に、新しい Vercel プロジェクトを作成します。

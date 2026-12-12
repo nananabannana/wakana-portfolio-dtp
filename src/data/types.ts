@@ -28,6 +28,8 @@ export interface WorkImage {
   tall?: boolean;
   /** 背景をグレーにして余白を持たせる（ロゴなど） */
   framed?: boolean;
+  /** 一覧カードで切り抜かず全体を表示する（横長のキービジュアルなど）。背景色を指定 */
+  containBg?: string;
 }
 
 export interface ProcessStep {
@@ -67,6 +69,8 @@ export interface Work {
   cover: WorkImage | null;
   gallery: WorkImage[];
   url?: { href: string; label: string } | null;
+  /** 縦長LPを章ごとに切り分けて横に並べる表示 */
+  storyboard?: { images: { src: string; label: string }[]; full: string } | null;
   /** 関連作品（slug） */
   related?: string[];
   /** レビュー表示でのみ見える、本人確認用メモ */

@@ -56,12 +56,12 @@ export function WorkCard({ work, index }: { work: Work; index: number }) {
   return (
     <article className="group">
       <Link to={`/works/${work.slug}`} className="block" aria-label={`${work.title}の詳細を見る`}>
-        <div className="relative aspect-[4/3] overflow-hidden bg-tint">
+        <div className="relative aspect-[4/3] overflow-hidden bg-tint" style={cover?.containBg ? { background: cover.containBg } : undefined}>
           {cover ? (
             <Img
               image={cover}
               className={`h-full w-full transition-opacity duration-300 group-hover:opacity-90 ${
-                cover.framed ? 'object-contain p-[12%]' : cover.tall ? 'object-cover object-top' : 'object-cover'
+                cover.framed ? 'object-contain p-[12%]' : cover.containBg ? 'object-contain' : cover.tall ? 'object-cover object-top' : 'object-cover'
               }`}
             />
           ) : (

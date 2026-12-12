@@ -16,17 +16,17 @@ import bannerSetB from '@/assets/works/banner/set-b.webp';
 import brandLogo from '@/assets/works/branding/logo.webp';
 import brandGuideline from '@/assets/works/branding/guideline.webp';
 
-/**
- * 旧ポートフォリオ（Wix）の画像。
- * 作業環境からダウンロードできなかったため、いったん Wix の画像URLを参照している。
- * 差し替え方法は README の「Wix画像のローカル化」を参照。
- */
-const wix = (id: string) => `https://static.wixstatic.com/media/${id}`;
-const WIX = {
-  sprayLp: wix('330b51_21f8628a00214da0b5aac69031c64f51~mv2.png'),
-  trainingLp: wix('330b51_8695c24da45a4c95aecd5de8a42cc28c~mv2.jpg'),
-  newProduct: wix('330b51_1bce7d7e9ab14bfc9def98f7ca86579f~mv2.png'),
-};
+import sprayCover from '@/assets/works/product-lp/cover.webp';
+import sprayFull from '@/assets/works/product-lp/lp-full.jpg';
+import spray01 from '@/assets/works/product-lp/lp-01.webp';
+import spray02 from '@/assets/works/product-lp/lp-02.webp';
+import spray03 from '@/assets/works/product-lp/lp-03.webp';
+import spray04 from '@/assets/works/product-lp/lp-04.webp';
+import spray05 from '@/assets/works/product-lp/lp-05.webp';
+import spray06 from '@/assets/works/product-lp/lp-06.webp';
+import spray07 from '@/assets/works/product-lp/lp-07.webp';
+import trainingCover from '@/assets/works/training-lp/cover.webp';
+import newProductCover from '@/assets/works/new-product/cover.webp';
 
 export const categories: Category[] = [
   {
@@ -153,13 +153,13 @@ export const works: Work[] = [
     slug: 'product-lp',
     category: 'web',
     kind: '製品LP',
-    title: '除菌スプレーの製品LP',
+    title: '除菌スプレー「one wipe」の製品LP',
     type: 'work',
     published: true,
     client: null,
     period: null,
-    summary: '除菌スプレーの特長を、縦スクロールで順に伝える製品ランディングページ。',
-    project: '除菌スプレーのLPデザイン制作。',
+    summary: '多目的クリーナー「one wipe」の特長を、縦スクロールで順に伝えるスマートフォン向け製品LP。',
+    project: '除菌スプレー「one wipe」のスマートフォン向けLPのデザインを制作しました。',
     background: null,
     challenge: null,
     concept: null,
@@ -168,27 +168,38 @@ export const works: Work[] = [
     process: null,
     outcome: '制作時間：約12時間',
     cover: {
-      src: WIX.sprayLp,
-      alt: '除菌スプレーの製品LPのデザイン（縦長の全体図）。',
-      tall: true,
+      src: sprayCover,
+      alt: '製品LPのファーストビュー。「洗浄、その先へ。」のコピーと、水しぶきを背景にしたone wipeのボトル写真。',
+      framed: true,
     },
     gallery: [],
+    storyboard: {
+      full: sprayFull,
+      images: [
+        { src: spray01, label: 'ファーストビュー・商品紹介' },
+        { src: spray02, label: '4つのポイント（01・02）' },
+        { src: spray03, label: '4つのポイント（03・04）' },
+        { src: spray04, label: '品質・安心感' },
+        { src: spray05, label: 'お悩みと解決策' },
+        { src: spray06, label: '導入事例' },
+        { src: spray07, label: 'お客様の声・試験結果' },
+      ],
+    },
     reviewNotes: [
       'クライアント名・制作時期・背景・課題・コンセプトが未記載です。',
       '担当範囲は旧ポートフォリオの「LPデザイン制作」から「デザイン」としています。コーディングも担当したか確認してください。',
-      '画像はWixのURLを参照中です。ローカル化を推奨します。',
     ],
   },
   {
     slug: 'training-lp',
     category: 'web',
     kind: 'オンライン研修LP',
-    title: 'オンライン研修のランディングページ',
+    title: 'ISO審査員研修（オンライン版）のLP',
     type: 'work',
     published: true,
     client: null,
     period: null,
-    summary: 'オンライン研修の申込みを促すLPを、デザインからコーディングまで制作。',
+    summary: 'オンライン版ISO9001審査員研修コースの申込みを促すLPを、デザインからコーディングまで制作。',
     project: 'オンライン研修のLP制作。デザインとコーディングを担当しました。',
     background: null,
     challenge: null,
@@ -198,15 +209,14 @@ export const works: Work[] = [
     process: null,
     outcome: null,
     cover: {
-      src: WIX.trainingLp,
-      alt: 'オンライン研修LPのデザイン。',
+      src: trainingCover,
+      alt: 'オンライン版ISO9001審査員研修コースのLPのファーストビュー。「最安値に挑戦」の大きな見出しと価格訴求、ノートパソコンの前で話す男性の写真。',
     },
     gallery: [],
     url: { href: 'https://wyweb.shop/training-course/', label: 'サイトを見る' },
     reviewNotes: [
       'クライアント名が元資料に記載されていません。社内業務か受託かも分かれば区分を「インハウス／受託」に更新できます。',
       '公開URL（wyweb.shop）が採用サイトと同じドメインです。社内案件か、デモ用の掲載先かを確認してください。',
-      '画像はWixのURLを参照中です。',
     ],
   },
   {
@@ -320,12 +330,12 @@ export const works: Work[] = [
     slug: 'new-product-visual',
     category: 'graphic',
     kind: '新商品訴求画像',
-    title: '新商品を訴求するWebサイトのトップ画像',
+    title: 'スマートロック新商品のトップビジュアル',
     type: 'work',
     published: true,
     client: null,
     period: null,
-    summary: '新商品の発売を伝える、Webサイトのトップビジュアル。',
+    summary: 'スマートロック「RemoteLOCK 8j」の新商品を訴求する、Webサイトのトップビジュアル。',
     project: '新商品訴求のためのWebサイトのトップ画像を制作しました。',
     background: null,
     challenge: null,
@@ -335,13 +345,13 @@ export const works: Work[] = [
     process: null,
     outcome: null,
     cover: {
-      src: WIX.newProduct,
-      alt: '新商品を訴求するWebサイトのトップ画像。',
+      src: newProductCover,
+      alt: '黒からオレンジのドット模様の背景に、赤いスマートロック「RemoteLOCK 8j」の製品写真と「美しさを極めたスマートロック」のコピー。ブラックのカラーバリエーションを円形で添えている。',
+      containBg: '#000',
     },
     gallery: [],
     reviewNotes: [
-      'クライアント名・商品名・担当範囲が元資料に記載されていません。',
-      '画像はWixのURLを参照中です。',
+      'クライアント名・担当範囲が元資料に記載されていません。',
     ],
   },
   {
