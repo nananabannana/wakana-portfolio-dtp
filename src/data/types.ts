@@ -67,10 +67,6 @@ export interface Work {
   outcome: Text | string[];
 
   cover: WorkImage | null;
-  /** 詳細ページでだけ使う画像（背景を白にした版など）。未指定なら cover */
-  detailCover?: WorkImage;
-  /** true の場合、詳細ページの画像にグレーの背景を敷かない */
-  plainImages?: boolean;
   gallery: WorkImage[];
   url?: { href: string; label: string } | null;
   /** 縦長LPを章ごとに切り分けて横に並べる表示 */
