@@ -131,6 +131,46 @@ export default function WorkDetail() {
         </Container>
       )}
 
+      {work.storyboard && (
+        <section aria-labelledby="storyboard-title" className="mt-16 md:mt-20">
+          <Container>
+            <div className="flex flex-wrap items-end justify-between gap-3 border-t border-ink pt-6">
+              <div>
+                <h2 id="storyboard-title" className="eyebrow text-ink">
+                  Page Structure
+                </h2>
+                <p className="mt-1 text-sm text-sub">縦長のLPを章ごとに切り分け、構成の流れが一覧できるように並べています。</p>
+              </div>
+              <a href={work.storyboard.full} target="_blank" rel="noopener noreferrer" className="link-underline text-sm">
+                LP全体を1枚で見る ↗<span className="sr-only">（新しいタブで開きます）</span>
+              </a>
+            </div>
+          </Container>
+          <div className="mx-auto mt-8 max-w-[1180px]">
+            <ol
+              className="flex snap-x snap-mandatory scroll-px-6 gap-5 overflow-x-auto px-6 pb-6 md:scroll-px-10 md:px-10"
+              tabIndex={0}
+              aria-label="LPの章（横にスクロールできます）"
+            >
+              {work.storyboard.images.map((c, i) => (
+                <li key={c.src} className="w-[64vw] max-w-[240px] shrink-0 snap-start">
+                  <p className="mb-3 flex gap-2 text-xs leading-snug">
+                    <span className="font-['Inter'] tabular-nums text-faint">{String(i + 1).padStart(2, '0')}</span>
+                    <span>{c.label}</span>
+                  </p>
+                  <a href={c.src} target="_blank" rel="noopener noreferrer" className="block border border-line bg-paper hover:opacity-90">
+                    <img src={c.src} alt={`LPの${c.label}部分`} loading="lazy" decoding="async" className="block w-full" />
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <Container>
+            <p className="text-xs text-sub">横にスクロールすると、続きの章をご覧いただけます。画像をクリックすると拡大表示します。</p>
+          </Container>
+        </section>
+      )}
+
       <Container className="mt-16 md:mt-20">
         <ReviewNotes notes={work.reviewNotes} />
         <Block label="Project" ja="制作物の概要" value={work.project} review={review} />
