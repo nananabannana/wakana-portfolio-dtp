@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Container } from '@/components/Layout';
 import { WorkCard } from '@/components/WorkParts';
+import HeroGallery from '@/components/HeroGallery';
 import { categories, findWork, worksByCategory } from '@/data/works';
 import { dutyMap, profile, profileReviewNotes } from '@/data/profile';
 import { ReviewNotes, useReview } from '@/lib/review';
@@ -30,24 +31,35 @@ export default function Home() {
 
   return (
     <>
-      {/* ───── HERO ───── */}
-      <section aria-labelledby="hero-title" className="pb-20 pt-20 md:pb-28 md:pt-32">
+      {/* ───── HERO（作品ギャラリー） ───── */}
+      <section aria-labelledby="hero-title" className="pb-16 pt-8 md:pb-24 md:pt-12">
         <Container>
-          <p className="eyebrow mb-8">{profile.title}</p>
-          <h1 id="hero-title" className="text-[2rem] font-bold leading-[1.45] tracking-[0.04em] sm:text-[2.6rem] md:text-[3.4rem]">
-            {profile.heroCopy.map((line) => (
-              <span key={line} className="block">
-                {line}
-              </span>
-            ))}
-          </h1>
-          <div className="mt-12 grid gap-10 md:mt-16 md:grid-cols-12">
+          <div className="mb-7 grid items-end gap-5 md:mb-9 md:grid-cols-12">
+            <div className="md:col-span-8">
+              <p className="eyebrow mb-4">{profile.title}</p>
+              <h1 id="hero-title" className="text-[1.6rem] font-bold leading-[1.5] tracking-[0.04em] sm:text-[2rem] md:text-[2.5rem]">
+                {profile.heroCopy.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </h1>
+            </div>
+            <div className="md:col-span-4 md:text-right">
+              <p className="text-base font-bold">{profile.nameJa}</p>
+              <p className="font-['Inter'] text-xs tracking-wide text-sub">{profile.nameEn}</p>
+            </div>
+          </div>
+        </Container>
+
+        <HeroGallery />
+
+        <Container className="mt-12 md:mt-16">
+          <div className="grid gap-6 md:grid-cols-12">
             <p className="text-[0.95rem] leading-[2] text-sub md:col-span-7">{profile.heroLead}</p>
-            <div className="md:col-span-4 md:col-start-9">
-              <p className="text-lg font-bold">{profile.nameJa}</p>
-              <p className="font-['Inter'] text-sm tracking-wide text-sub">{profile.nameEn}</p>
-              <Link to="/#web" className="link-underline mt-6 inline-block text-sm font-medium">
-                作品を見る →
+            <div className="md:col-span-4 md:col-start-9 md:text-right">
+              <Link to="/#web" className="link-underline text-sm font-medium">
+                作品一覧を見る →
               </Link>
             </div>
           </div>
