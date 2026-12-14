@@ -50,6 +50,7 @@ export default function WorkDetail() {
   const prev = idx > 0 ? list[idx - 1] : null;
   const next = idx < list.length - 1 ? list[idx + 1] : null;
   const tools = work.tools?.filter((t) => review || !t.verify);
+  const cover = work.detailCover ?? work.cover;
 
   const meta: { k: string; v: React.ReactNode }[] = [
     { k: 'Client', v: work.client },
@@ -116,18 +117,25 @@ export default function WorkDetail() {
         </header>
       </Container>
 
-      {work.cover && (
+      {cover && (
         <Container className="mt-12 md:mt-16">
-          <figure className={`bg-tint ${work.cover.framed ? 'px-[10%] py-[12%]' : ''}`}>
-            {work.cover.tall ? (
+          <figure
+            className={`${work.plainImages ? '' : 'bg-tint'} ${cover.framed ? 'px-[12%] py-[10%]' : ''}`}
+            style={cover.containBg ? { background: cover.containBg } : undefined}
+          >
+            {cover.tall ? (
               <div className="mx-auto max-h-[80vh] max-w-[480px] overflow-y-auto" tabIndex={0} aria-label="LP全体（スクロールして閲覧）">
-                <Img image={work.cover} loading="eager" className="block w-full" />
+                <Img image={cover} loading="eager" className="block w-full" />
               </div>
             ) : (
-              <Img image={work.cover} loading="eager" className="mx-auto block h-auto max-h-[78vh] w-auto max-w-full" />
+              <Img
+                image={cover}
+                loading="eager"
+                className={`mx-auto block w-auto max-w-full ${cover.containBg ? 'h-[min(72vh,620px)] object-contain' : 'h-auto max-h-[78vh]'}`}
+              />
             )}
           </figure>
-          {work.cover.tall && <p className="mt-3 text-center text-xs text-sub">枠内をスクロールすると、LPの全体をご覧いただけます。</p>}
+          {cover.tall && <p className="mt-3 text-center text-xs text-sub">枠内をスクロールすると、LPの全体をご覧いただけます。</p>}
         </Container>
       )}
 
@@ -186,7 +194,7 @@ export default function WorkDetail() {
           <div className="grid gap-10 md:gap-14">
             {work.gallery.map((g) => (
               <figure key={g.src}>
-                <div className="bg-tint">
+                <div className={work.plainImages ? '' : 'bg-tint'}>
                   <Img image={g} className="mx-auto block h-auto max-h-[85vh] w-auto max-w-full" />
                 </div>
                 {g.caption && <figcaption className="mt-3 text-xs text-sub">{g.caption}</figcaption>}
