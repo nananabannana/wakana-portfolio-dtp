@@ -61,7 +61,7 @@ export function WorkCard({ work, index }: { work: Work; index: number }) {
             <Img
               image={cover}
               className={`h-full w-full transition-opacity duration-300 group-hover:opacity-90 ${
-                cover.framed ? 'object-contain p-[12%]' : cover.containBg ? 'object-contain' : cover.tall ? 'object-cover object-top' : 'object-cover'
+                cover.framed ? 'object-contain p-[14%]' : cover.containBg ? 'object-contain' : cover.tall ? 'object-cover object-top' : 'object-cover'
               }`}
             />
           ) : (
