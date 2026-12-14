@@ -2,17 +2,14 @@ import type { Category, Work } from './types';
 
 import corporateCover from '@/assets/works/corporate/cover.webp';
 import recruitCover from '@/assets/works/recruit/cover.webp';
-import recruitCoverWhite from '@/assets/works/recruit/cover-white.webp';
 import recruitFv from '@/assets/works/recruit/fv.webp';
 import recruitNumber from '@/assets/works/recruit/number.webp';
 import lpfvCover from '@/assets/works/lp-fv/cover.webp';
 import lpfvVariations from '@/assets/works/lp-fv/variations.webp';
 import lpfvSp from '@/assets/works/lp-fv/sp.webp';
-import lpfvMock from '@/assets/works/lp-fv/mock.webp';
 import cvrCover from '@/assets/works/cvr/cover.webp';
 import cvrGa4 from '@/assets/works/cvr/ga4.webp';
 import bannerCover from '@/assets/works/banner/cover.webp';
-import bannerCoverWhite from '@/assets/works/banner/cover-white.webp';
 import bannerSetA from '@/assets/works/banner/set-a.webp';
 import bannerSetB from '@/assets/works/banner/set-b.webp';
 import brandLogo from '@/assets/works/branding/logo.webp';
@@ -139,11 +136,6 @@ export const works: Work[] = [
       src: recruitCover,
       alt: '採用サイトをPC・タブレット・スマートフォンで表示したモックアップ。赤を基調に、社員がジャンプする写真のファーストビュー。',
     },
-    detailCover: {
-      src: recruitCoverWhite,
-      alt: '採用サイトをPC・タブレット・スマートフォンで表示したモックアップ。赤を基調に、社員がジャンプする写真のファーストビュー。',
-    },
-    plainImages: true,
     gallery: [
       { src: recruitFv, alt: '採用サイトのファーストビュー。「何をするかじゃない、誰とするかだ。」のコピーと社員の写真。', caption: 'ファーストビュー' },
       { src: recruitNumber, alt: '「NUMBER 数字で見る3AC」ページ。業界シェア、創業年数、お客様数、平均年齢などを赤枠のカードで整理したレイアウト。', caption: '数字で見る3AC：情報をカード単位で整理' },
@@ -264,7 +256,6 @@ export const works: Work[] = [
     },
     gallery: [
       { src: lpfvVariations, alt: '訴求軸の異なる3種類のスマートフォン用ファーストビュー。', caption: '訴求軸ごとのバリエーション' },
-      { src: lpfvMock, alt: 'ファーストビューをPCとスマートフォンに表示したモックアップ。', caption: 'PC・スマートフォン表示' },
       { src: lpfvSp, alt: 'スマートフォン用ファーストビュー2点。', caption: 'スマートフォン用FV' },
     ],
     reviewNotes: [
@@ -413,11 +404,6 @@ export const works: Work[] = [
       src: bannerCover,
       alt: 'スマートフォンに表示された2種類の広告バナーのモックアップ。',
     },
-    detailCover: {
-      src: bannerCoverWhite,
-      alt: 'スマートフォンに表示された2種類の広告バナーのモックアップ。',
-    },
-    plainImages: true,
     gallery: [
       { src: bannerSetA, alt: '訴求軸の異なる広告バナー2点。イラストを使った講座の案内と、文字中心の副業セミナーの案内。', caption: '訴求軸の異なるバリエーション' },
       { src: bannerSetB, alt: '人物写真を使ったセミナー案内バナー2点。', caption: '同一トーンでのパターン展開' },
