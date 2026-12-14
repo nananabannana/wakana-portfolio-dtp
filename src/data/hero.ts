@@ -5,12 +5,12 @@
  * 非公開（published: false）や画像のない作品は自動的に除外されます。
  */
 export const heroSlides: { slug: string; pad?: boolean }[] = [
+  { slug: 'logo-guideline', pad: true },
   { slug: 'recruit-site' },
   { slug: 'product-lp' },
-  { slug: 'new-product-visual' },
-  { slug: 'logo-guideline', pad: true },
-  { slug: 'ad-banners' },
   { slug: 'corporate-site' },
+  { slug: 'new-product-visual' },
+  { slug: 'ad-banners' },
   { slug: 'lp-first-view' },
   { slug: 'training-lp' },
 ];
