@@ -44,6 +44,7 @@ export const profile = {
   toolGroups: [
     { label: 'Design', items: ['Figma', 'Photoshop', 'Illustrator', 'Adobe XD'] },
     { label: 'Web', items: ['HTML / CSS', 'JavaScript', 'PHP', 'WordPress', 'Studio'] },
+    { label: 'Print', items: ['印刷用データ作成（名刺のトンボ処理など）'] },
     { label: 'Analytics', items: ['Google Analytics 4', 'Google Search Console', 'Hotjar', 'SEO'] },
     { label: 'Other', items: ['ChatGPT などの生成AI', '英語（TOEIC 865点）'] },
   ],
@@ -103,7 +104,7 @@ export const dutyMap: { duty: string; slugs: string[]; note?: string }[] = [
 export const profileReviewNotes = [
   'キャッチコピー・リード文・「強み」の文章は、今回の面接向けに新たに書き起こしたものです。ご自身の言葉として違和感がないか確認してください。',
   '現行サイトの「5+ Years」「3+業種」などの数値は、根拠を確認できなかったため掲載していません。',
-  'ツールに InDesign が含まれていません。使用経験があれば追加すると、DTP業務との関連が伝わりやすくなります。',
+  'InDesign は使用経験なし。名刺制作でのトンボ処理の経験を「Print」として追加しました。',
   '「TOEIC 865点」「日英翻訳・英文サイト制作に対応」は旧ポートフォリオの記載です。TOEICの取得年を確認してください。',
   '現在の業務（求人広告・採用支援など）を経歴に追記するか確認してください。',
   '対応表の「紙媒体の実務経験は多くない」という一文は、ご自身の認識と合っているか確認してください。',

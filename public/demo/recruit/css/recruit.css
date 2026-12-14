@@ -1,0 +1,2797 @@
+@charset "utf-8";
+
+
+html{
+    /* 1rem = 16pxと定義 */
+    font-size: 16px;
+  }
+/*--------------------------------------------
+
+PC用基本設定
+
+--------------------------------------------*/
+body {
+    color: #212121;
+    font-size: 17px;
+	font-weight:normal;
+	font-family:"ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN", "游ゴシック","YuGothic", "游ゴシック体","メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+    line-height: 1.6;
+    letter-spacing: 0.07em;
+    background-size: 100%;
+	display: block;
+    margin:0;
+}
+.body-inside {
+    overflow-x: hidden
+}
+a {
+	color:#555;
+	text-decoration:none;
+	-webkit-transition: 0.5s;
+    -moz-transition: 0.5s;
+    -o-transition: 0.5s;
+    -ms-transition: 0.5s;
+    transition: 0.5s;
+}
+ul li{
+    list-style: none;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.container{
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+.widecontainer{
+ margin: 0 2%;
+ width:96%;
+}
+
+.sectionbox{
+    margin: 9rem auto;
+}
+.sectionbox2{
+    margin: 4rem auto;
+}
+
+.inner{
+    margin: 0 2%;
+}
+.flexbox {
+    display: flex;
+    justify-content:center;
+    /* align-items: center; */
+}
+
+.flexbox_archives_btn{
+    display: flex;
+    justify-content: center;
+}
+.archives_btn{
+    display: flex;
+    justify-content: flex-end;
+}
+.orverwidth{
+    margin:0 -200%;
+    padding:0 200%;
+}
+/* 基本文字設定 */
+.headline {
+    font-size: 48px;
+    margin-bottom: 3rem;
+    position: relative;
+    letter-spacing: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+.headline span {
+    font-family: 'Roboto';
+    font-size: 16px;
+    display: block;
+    line-height: 1;
+    margin-top: 2px;
+    font-weight: normal;
+}
+.fontred{
+    color: #C62421;
+}
+
+.fontwhite{
+    color: #fff;
+}
+.emfont{
+    font-size: 64px;
+    margin-bottom: 1rem;
+}
+.fontBold{
+    font-weight: bold;
+}
+.emMessage{
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: .5rem;
+}
+.emMessage02 {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.alignleft1 {
+    text-align: left;
+    width: 45%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.alignleft2 {
+    text-align: left;
+    width: 68%;
+    /* max-width: 800px; */
+    margin: 0 auto;
+}
+
+
+/*--------------------------------------------
+レスポンシブ用基本設定
+--------------------------------------------*/
+.for_pc{
+    display: block;
+}
+.for_sp{
+    display: none;
+}
+.for_tb {
+    display: none;
+}
+/*--------------------------------------------
+ボタンデザイン
+--------------------------------------------*/
+/* 黒いスタイリッシュボタン*/
+.center{
+    text-align: center;
+}
+.btnbox01,.btnbox02{
+    margin: 1.5rem 0;
+ }
+.btnbox01 a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin: 0 1rem 0 auto;
+    padding: 20px;
+    width: 300px;
+    color:white;
+    font-weight: normal;
+    font-size: 16px;
+    background-color: #181818;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+  /* ゴーストボタン*/
+.btnbox02 a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin: 0 auto;
+    padding:  16px 20px;
+    width: 300px;
+    color:white;
+    border: solid 2px white;
+    font-weight: normal;
+    font-size: 18px;
+    background-color: none;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+.btnbox01 a:hover{
+    background-color: #C62421;
+    transition: 0.3s;
+}
+.btnbox02 a:hover{
+    background-color: #ffffff;
+    color:#C62421;
+    transition: 0.3s;
+}
+
+.btnbox01 a::before,.btnbox02 a::before {
+    content: '';
+    position: absolute;
+    top: calc(75% - 6px);
+    right: 1rem;
+    transform: translateY(calc(-70% - 2px)) rotate(45deg);
+    width: 20px;
+    height: 1.7px;
+    background-color: white;
+    transition: 0.3s;
+  }
+  .btnbox01 a::after,.btnbox02 a::after {
+    content: '';
+    position: absolute;
+    top: 75%;
+    right: 1.1rem;
+    transform: translateY(-50%);
+    width: 70px;
+    height: 2px;
+    background-color: white;
+    transition: 0.3s;
+  }
+  .btnbox02 a:hover::before,.btnbox02 a:hover::after{
+      background-color: #C62421;
+      transition: 0.3s;
+  }
+
+
+  /* 濃いグレーのボタン */
+
+.normalBtn {
+    display: flex;
+    justify-content: center;
+    
+}
+ .normalBtn a{
+        background-color:#363636;
+        color: white;
+        padding: 1.5rem 1rem;
+        width: 100%;
+        text-align: center;
+        font-size: 20px;
+        position: relative;
+        margin: 0 1rem;
+        display: inline-block;
+}
+.hdr_entry_sp .arrow i {
+    position: absolute;
+    right: 24px;
+    top: 38%;
+}
+
+/*--------------------------------------------
+		Header / ヘッダー
+--------------------------------------------*/
+.for_pcnav{
+    display: block;
+}
+
+.for_spnav{
+    display: none;
+}
+
+header {
+	width: 100%;
+    box-sizing: border-box;
+    position: fixed;
+    z-index: 100;
+    background-color: #fff;
+}
+header .hdr_fixed {
+	display: flex;
+	justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    box-shadow: 0 0 30px rgb(0 0 0 / 8%);
+}
+
+header .hdr_left{
+ display: flex;
+align-items: center;
+}
+header .hdr_logo{
+    padding-left: 2rem;
+}
+header .hdr_year p{
+    font-size: 12px;
+    padding-left: .5rem;
+    font-weight: bold;
+}
+
+header .hdr_logo img{
+    width: 176px;
+    height: auto;
+}
+
+header .nav_pc{
+    width: 70%;
+    font-size: 16px;
+}
+header .hdr_fixed .navmenu{
+    text-align: right;
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+    height: 80px;   
+}
+
+header .hdr_fixed .navmenu > li {
+	text-align: center;
+	position: relative;
+    height: 80px;
+}
+header .hdr_fixed .navmenu li a,
+header .hdr_fixed .navmenu li p {
+	color: #333;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1;
+    display: block;
+    padding: 2rem .75rem;
+}
+
+header .hdr_fixed .navmenu li a.maintab::after {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  content: '';
+  width: 100%;
+  height: 1px;
+  background: #D1281F;
+  transform: scale(0, 1);
+  transform-origin: left top;
+  transition: transform .3s;
+}
+header .hdr_fixed .navmenu li.hdr_contact a{
+    background-color: #181818;
+    padding: 32px;
+    padding-right: 5.5rem;
+    padding-left: 2rem;
+    font-size: 16px;
+    position: relative;
+    margin-left: 1rem;
+}
+header .hdr_fixed .navmenu li.hdr_contact a:before {
+    display: block;
+    content: '';
+    position: absolute;
+    top: 34px;
+    left: 25px;
+    width: 160px;
+    height: 36px;
+    background-image: url(../img/arrow.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100px auto;
+}
+
+header .hdr_fixed .navmenu li.hdr_contact a:hover{
+    background-color: #C62421;
+    transition: 0.3s;
+}
+
+header .hdr_fixed .navmenu li.hdr_contact img{
+    width: 1.2rem;
+    padding-right: 0.3rem;
+    vertical-align: middle;
+}
+
+header .hdr_fixed .navmenu li.hdr_contact a{
+    color: #fff;
+}
+header .hdr_fixed .navmenu li.hdr_contact a::after{
+    background: none;
+}
+header .hdr_fixed .navmenu li.hdr_contact a::after{
+    transform: none;
+    transition: unset;
+}
+header .hdr_fixed .navmenu li a:hover::after {
+  transform: scale(1, 1);
+}
+header .hdr_fixed .navmenu li p:hover {
+	cursor:pointer;
+}
+
+/* ドロップダウンリスト 1122pxで切り替え */
+
+header .hdr_fixed .navmenu .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+.navmenu .dropdown-content {
+	top:100%;
+	left: 0;
+	position: absolute;
+	z-index: 9999;
+    background-color: #f5f5f5;
+    padding:0 1rem;
+    width: 144px;
+    transform: scaleY(0);/*デフォルトでは非表示の状態にしておく*/
+    transform-origin: center top;/*変形を適応する基準をtopとする*/
+    transition: all .2s;
+}
+header .hdr_fixed .navmenu .dropdown-content li a{
+    border-top: 1px solid #dcdcdc;
+    line-height: 1.4;
+    padding:1rem 0;
+    padding-left: 1.5rem;
+    text-align: left;
+    font-size: 14px;
+    display: block;
+    transition: top 0.7s, 
+}
+
+.navmenu .dropdown:hover > ul {
+    transform: scaleY(1);
+}
+
+header .hdr_fixed .navmenu .dropdown-content li a:hover span{
+    color: #C62421;
+    transform: translateX(5px);
+}
+
+header .hdr_fixed .navmenu .dropdown-content li a::before{
+    height: 10px;
+    left: 10%;
+    transform: translateY(50%);
+    width: 6px;
+    background: url(../img/ico-arrow_black.png) no-repeat;
+    background-size: 100% 100%;
+    content: "";
+    display: block;
+    position: absolute;
+}
+
+/* SNS
+------------------------------*/
+.header-sns{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.header-sns .dropdown p img{
+    width: 1rem;
+}
+
+.header-sns .sns-list__items{
+    position: relative;
+}
+
+.header-sns .sns-list__items span{
+    padding: .5rem .25rem;
+    font-size: 13px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    opacity: 0;
+    visibility: hidden;
+    z-index: -1;
+    border: 1px solid red;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+}
+.header-sns .sns-list__items span::before{
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    background-color: #fff;
+    border: 1px solid;
+    border-color: red red transparent transparent;
+    position: absolute;
+    top: -5px;
+    z-index: -1;
+    transform: rotate(-45deg);
+}
+
+.header-sns .sns-list__items:not(:last-child) span{
+    width: 12.5rem;
+    transform: translate(-65%, -30%);
+}
+
+.header-sns .sns-list__items:not(:last-child) span::before{
+    right: 23%;
+}
+.header-sns .sns-list__items:last-child span::before{
+    right: 21px;
+}
+
+.header-sns .sns-list__items:last-child span{
+    width: 8rem;
+    transform: translate(-65%, -30%);
+}
+
+.header-sns .sns-list__items img{
+    width: 1.1rem;
+    height: auto;
+}
+
+@media (hover:hover) and (pointer:fine){
+    .header-sns .sns-list__items a:hover img{
+        opacity: .6;
+        transition: .3s;
+    }
+
+    .header-sns .sns-list__items:not(last-child) a:hover + span{
+        transform: translate(-65%,55%);
+        opacity: 1;
+        visibility: visible;
+        transition: .3s;
+    }
+    .header-sns .sns-list__items:last-child a:hover + span{
+        transform: translate(-65%, 55%);
+        opacity: 1;
+        visibility: visible;
+        transition: .3s;
+    }
+    header .hdr_fixed .navmenu .dropdown-content li .header-sns__link:hover span{
+        transform: translate(0,0);
+    }
+    header .hdr_fixed .navmenu .dropdown-content li .header-sns__link:hover img{
+        opacity: .6;
+    }
+}
+header .hdr_fixed .navmenu .dropdown .dropdown-content li .header-sns__link {
+    font-size: 11px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.dropdown-content li .header-sns__link img{
+    width: 1rem;
+}
+
+
+/*--------------------------------------------
+		breadcrumb / ぱんくず
+--------------------------------------------*/
+
+.breadcrumb{
+    background-color: #363636;
+    padding: 8px 0;
+}
+.breadcrumb nav ul{
+    display: flex;
+    max-width: 1200px;
+    width:90%;
+    margin: 0 auto;
+}
+.breadcrumb nav ul li a,.breadcrumb nav ul li{
+    color: #C1C1C1;
+    font-size: 12px;
+}
+.breadcrumb nav ul li a:hover{
+    text-decoration: underline;
+}
+.breadcrumb ul li::after {
+    content: '＞';
+    padding: 5px 7px;
+}
+.breadcrumb ul li:last-child::after {
+    content: '';
+    padding: 0;
+}
+
+/*--------------------------------------------
+エントリー
+--------------------------------------------*/
+.entryarea{
+    padding: 9rem 1rem;
+    background-color: #D92619;
+    text-align: center;
+    position: relative;
+}
+.entryarea:hover{
+    /* background-color: #C62421; */
+    opacity: .9;
+    transition: 0.3s;
+}
+.entrybox p{
+        color: #fff;
+        font-size: 1.2rem;
+        line-height: 3.6rem;
+}
+ /*--------------------------------------------
+  フッター
+  --------------------------------------------*/
+  footer{
+    background-color: #363636;
+    color: #fff;
+    font-size: 14px;
+}
+footer p{
+  font-size: 16px;
+  font-weight: bold;
+  padding-bottom: 8px;
+}
+footer a {
+    color: #C1C1C1;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+footer .sitemap{
+    padding: 6rem 0;
+    border-bottom: 1px solid #646464;
+}
+
+footer .link_list ul{
+    padding: 0 2.5rem;
+    border-left: 1px solid #646464;
+}
+
+footer .link_list ul:first-child{
+  border-left:none;
+}
+
+footer .link_list ul:last-child{
+    padding-right: 0;
+}
+
+footer .copyright p{
+    color: #fff;
+    text-align: center;
+    padding: 24px 0;
+    text-align: center;
+    font-size: 12px;
+    font-weight: normal;
+    background-color: #333;
+}
+
+.for_pcnav_ftr{
+  display: block;
+}
+
+footer .ftr_bottom img.pmark_logo {
+    width: 5rem;
+  
+}
+
+
+
+/* 共通部分 */
+.ftr_bottom {
+display: flex;
+align-items: center;
+padding: 1rem;
+}
+.ftr_bottom p.ftr_year,.ftr_link p{
+  font-size: 12px;
+  padding-left: 1rem;
+  color: white;
+}
+
+.ftr_bottom .ftr_logo img{
+  /* padding-left:16px; */
+  width: 180px;
+  height: auto;
+}
+
+.ftr_link{
+margin-left: auto;
+align-items: center;
+}
+
+.ftr_link p i{
+  color: #D92619;
+  
+ }
+
+.ftr__sns{
+    padding: 0 1rem 1rem;
+}
+
+.ftr__sns .sns-list__items{
+    margin-bottom: .5rem;
+}
+
+.ftr__sns .sns-list__items a{
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+
+.ftr__sns .sns-list__items img{
+    margin-right: .25rem;
+    width: 1rem;
+    height: auto;
+    fill: white;
+    filter: grayscale(100%);
+    transition: .2s;
+}
+
+@media (hover:hover) and (pointer: fine){
+    .ftr__sns .sns-list__items a:hover img{
+        filter: grayscale(0);
+    }
+}
+
+/* トップに行くボタン */
+#pageTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 14px;
+  line-height: 1;
+  z-index: 99;
+  display: none;
+}
+
+#pageTop img {
+  width: 24px;
+  height: auto;
+}
+#pageTop a {
+  background: #B2B2B2;
+  text-decoration: none;
+  color: #fff;
+  width: 60px;
+  padding: 22px 4px;
+  text-align: center;
+  display: block;
+  border-radius: 90px;
+  opacity: 0.9;
+  transition: all .3s ease;
+}
+#pageTopp a:hover {
+  text-decoration: none;
+  opacity: .5;
+}
+
+
+/*--------------------------------------------
+
+下層ページタイトル部分
+
+--------------------------------------------*/
+.kvBox{
+    position: relative;
+    height: 560px;
+    width: 100%;
+    padding-top:80px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+}
+.kvBox::before{
+        /* 透過した黒を重ねる */
+        background-color: rgba(0,0,0,0.3);
+        /* どの範囲に重ねるかを指定 */
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        content: ' ';
+    }
+.kvScreen {
+    position: absolute;
+    left: 50%;
+    top: 63%;
+    transform: translateY(-63%) translateX(-50%);
+    width: 100%;
+    }
+    
+    .kvTopMessage h1{
+    font-size: 64px;
+    color: #fff;
+    text-align: center;
+    line-height: .7;
+    font-weight: 600;
+    } 
+    .kvTopMessage h1 span{
+        font-size:24px;
+     }
+  
+
+/*--------------------------------------------
+
+ トップページ
+
+--------------------------------------------*/
+/*--------------------------------------------
+ MV用
+--------------------------------------------*/
+.mvBox{
+    position: relative;
+  }
+  .mv {
+  position: relative;
+  width: 100%;
+  padding: 13rem 0 3rem;
+  background-image: url(../img/topbg_pc.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+  min-height: 700px;
+  }
+  .mvTopMessage p{
+  position:absolute;
+  top:12%;
+  left: 10%;
+  font-size: 48px;
+  color: #fff;
+  text-align: left;
+  }
+  .genkistaff img{
+    max-height: 736px;
+    width: auto; 
+    height: auto;
+    display: none;
+    position: absolute;
+    top:20%;
+    left:50%;
+    transform: translateX(-50%);
+    z-index: 1; 
+  }
+@media screen and (max-width:1660px) { 
+    .mv {
+        position: relative;
+        width: 100%;
+        padding: 10rem 0 3rem;
+        background-image: url(../img/topbg_pc.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        text-align: center;
+        min-height: 630px;
+        }
+        .mvTopMessage p{
+        position:absolute;
+        top:12%;
+        left: 10%;
+        font-size: 40px;
+        color: #fff;
+        text-align: left;
+        }
+        .genkistaff img{
+        max-height: 632px;
+        width: auto; 
+        height: auto;
+        display: none;
+        position: absolute;
+        top:20%;
+        left:50%;
+        transform: translateX(-50%);
+        z-index: 1; 
+        }
+}
+
+
+#heropic, #mojipic{
+    animation :imgfade 7s infinite;
+    animation-timing-function:ease-out;
+    opacity: 0;
+    }
+    
+    @keyframes imgfade {
+        0% {
+            opacity: 0;
+        }
+        
+        70% {
+            opacity: 1;
+        }
+    
+        85% {
+            opacity: 1;
+        }
+        100% {
+            opacity: 0;
+        }
+    }
+
+/*--------------------------------------------
+ FV以下トップページ
+--------------------------------------------*/
+/* ビジョンとか */
+
+.topmessage p{
+    font-size: 24px;
+    width:80%;
+    max-width: 800px;
+    margin: 0 auto;
+    font-weight: bold;
+}
+.topmessage p.headmsg{
+    font-size: 26px;
+    color:#D92619;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+/* 社風を知る */
+
+.topculture{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 0 auto;
+}
+.topculture_bg{
+    background-image: url(../img/cultureback_pc.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 34rem;
+    width: 100%;
+}
+@media screen and (max-width:1500px) { 
+    .topculture_bg{
+        background-image: url(../img/cultureback_mac.jpg);
+    }
+}
+@media screen and (max-width:1100px) { 
+    .topculture_bg{
+        background-image: url(../img/cultureback_tb.jpg);
+        height: 30rem;
+    }
+    .topculturebox{
+        padding: 6rem 0;
+    }
+}
+@media screen and (max-width:770px) { 
+    .topculture_bg{
+        background-image: url(../img/cultureback_sp.jpg);
+        height: 384px;
+    }
+}
+
+.culturebox {
+background-color: #C62421;
+padding:3rem;
+padding-top: 4rem;
+width:480px;
+height: 36rem;
+margin: 0 auto ;
+border-radius: 20px;
+}
+@media screen and (max-width:768px) { 
+    .culturebox {
+        width:328px;
+        height: 98%;
+    } 
+}
+@media screen and (max-width:520px) { 
+    .culturebox {
+        width:58%;
+        height: 380px;
+    } 
+}
+
+.culturedetail{
+    font-size: 18px;
+    text-align: left;
+    color: #fff;
+    padding: 1rem 3rem;
+}
+
+.culturebox .topcopy {
+    font-size: 32px;
+    color: #fff;
+ }
+
+/* メンバー */
+.topmember ul li{
+    padding: 1.5rem;
+}
+.topmember ul li p{
+    font-size: 16px;
+    margin-top: 1rem;
+    font-weight: bold;
+    line-height: 2;
+    letter-spacing: 1px;
+    text-align: center;
+}
+.topmember ul li p.name{
+    font-size: 24px;
+    margin-top: .5rem;
+    line-height: 2;
+    margin-top: 0px;
+}
+.topmember ul li p span {
+ background-color: #C62421;
+ color: white;
+ padding:.5rem 8px ;
+ margin-right: 0.4rem;
+
+}
+
+.topmember .imgbox{
+    /* width:300px; */
+    overflow:hidden;
+}
+.topmember .imgbox img{
+    transition:1s all;
+    width:100%;
+}
+ .topmember .imgbox img:hover{
+     transform:scale(1.2,1.2);
+     transition:1s all;
+}
+
+/* 採用情報 */
+.backgrey{
+    padding: 6rem 0; 
+     background-color:#363636 ;
+ }
+
+.toprecruit p{
+    color: #fff;
+    font-size: 25px;
+    width:70%;
+    margin: 0 auto;
+}
+.toprecruit ul li{
+    padding: 2.75rem 2rem;
+}
+
+a.fade img:hover{
+    box-shadow:0 0 10px 2px rgb(134, 134, 134);
+    transition: .5s;
+    transform: scale(1.05,1.05);
+}
+/*--------------------------------------------
+
+ 会社概要
+
+--------------------------------------------*/
+#company .kvBox{
+    background-image: url(../img/company/companyTop.jpg);
+}
+
+.about_company{
+    display: table-row;
+    width:100%;
+}
+
+.about_company dt{
+    display: table-cell;
+    padding: 2rem 1.5rem;
+    width: 22.38806%;
+    vertical-align: top;
+    font-size: 16px;
+    font-weight: bold;
+    border-bottom:1px solid #c8c8c8;
+}
+
+.about_company dd{
+    display: table-cell;
+    padding: 2rem 1.5rem;
+    font-size: 16px;
+    vertical-align: middle;
+    border-bottom:1px solid #c8c8c8;
+}
+
+.description_service dd p{
+    margin-bottom: 1rem;
+}
+.about_company dd .accessInfo{
+ margin-bottom: 2rem;
+}
+.mapbox {
+    margin-top: 1rem;
+    width:90%;
+}
+
+/*--------------------------------------------
+
+ ブランドメッセージ
+
+--------------------------------------------*/
+#brandmessage .for_pc{
+  display: inline;
+}
+
+.gray_bg{
+    padding-bottom: calc(200 / 17 * 1rem);
+    background-color: #F4F4F4;
+}
+
+#brandmessage .kvBox{
+    background: url(../img/brandmessage/entrance.png) no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.brandmessage{
+    margin-top: calc(150 / 17 * 1rem);
+    padding: calc(70 / 17 * 1rem) 0;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+.brandmessage::before{
+    content: "";
+    width: calc(100% - (100% - 1200px)/2);
+    height: 100%;
+    background-color: #fff;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+}
+/* 白背景のレスポンシブ対応 */
+@media (max-width:1200px) {
+    .brandmessage::before{
+        width: calc(100% - 4%);
+    }
+}
+.brandmessage:nth-child(odd)::before{
+    left: 0;
+}
+.brandmessage:nth-child(even)::before{
+    right: 0;
+}
+
+.brandmessage .container{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+
+.brandmessage h2{
+    font-size: 36px;
+}
+.brandmessage:nth-of-type(1) h2{
+    margin-bottom: 50px;
+}
+
+.brandmessage .underbar_red{
+    padding-bottom: 2px;
+    border-bottom: 3px solid #CC2A22;
+}
+
+.brandmessage h3{
+    font-size: 24px;
+}
+
+.brandmessage .brandmassage_spbr{
+    display: none;
+}
+
+.valueBox{
+    margin: 0 auto;
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: calc(100/17*1rem);
+}
+
+.valueBox_title{
+    width: 50%;
+    color: #fff;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.valueBox_redbg{
+    padding: 1rem 0;
+    width: 320px;
+    background-color: #CC2A22;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.valueBox_txt{
+    width: 50%;
+}
+.valueBox_cont{
+    margin-right: auto;
+    width: 22rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.valueBox_txt h4{
+    font-size: 24px;
+}
+.valueBox_txt ul{
+    text-align: start;
+}
+.valueBox_txt ul .valueBox_counter{
+    padding-right: .5rem;
+}
+
+/*--------------------------------------------
+
+ 代表メッセージ
+
+--------------------------------------------*/
+
+.kvTopMessage h1 span{
+	font-size:24px;
+	font-weight: normal;
+}
+#message .kvBox{
+    background-image: url(../img/company/messageTop.jpg);
+}
+
+#message .message1{
+  padding: 4rem 0 0;
+  background: #E4E4E4;
+
+}
+#message .messageInfo1{
+  display: flex;
+  align-items: center;
+}
+#message .messageInfo1 .messageText {
+  background: #fff;
+  padding: 2rem 2rem 0;
+}
+#message .message1 .messageTextBox {
+  border: 2px solid #fff;
+  padding: 0.5rem;
+}
+#message .messageInfo1 .messageText p {
+  display: flex;
+  align-items: center;
+  text-align: right;
+  font-weight: 600;
+  justify-content: flex-end;
+}
+#message .messageInfo1 .messageText p span,
+#message .messageInfo2 .messageText p span {
+	font-weight: bold;
+}
+#message .messageInfo1 .messageText h3 {
+  font-size: 40px;
+}
+#message .message2 {
+  background-color: #fff;
+  padding: 6rem 0;
+}
+#message .messageInfo2,#message .messageInfo3 {
+  display: flex;
+  align-items: flex-start;
+}
+#message .messageInfo2 img,#message .messageInfo3 img {
+  width: 50%;
+}
+#message .messageInfo2 .messageText h3,
+#message .messageInfo3 .messageText h3 {
+  font-size: 28px;
+  margin-bottom: 1rem;
+}
+#message .messageInfo1 .messageText h3 span,
+#message .messageInfo2 .messageText h3 span,
+#message .messageInfo3 .messageText h3 span {
+  color: #D92619;
+}
+#message .messageInfo2 .messageText {
+  padding: 0 0 0 2rem;
+}
+#message .messageInfo3 .messageText {
+  padding: 0 2rem 0 0;
+}
+#message .messageInfo3 {
+  padding: 4rem 0;
+}
+#message .message3 {
+  background-color: #F5F5F5;
+  padding: 6rem 0 4rem;
+
+}
+#message .message3 h3 span {
+  color: #D92619;
+  font-size: 28px;
+}
+#message .message3 h3{
+  font-size: 20px;
+  text-align: center;
+  line-height: 1;
+  background: url(../img/company/dot_h3.png) center bottom no-repeat;
+  padding-bottom: 2rem;
+  margin-bottom: 4rem;
+}
+#message .message3 .QandA {
+  background-color: #fff;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+#message .message3 .QandA .question {
+  display: flex;
+  align-items: center;
+  color: #D92619;
+  margin-bottom: 1.5rem;
+  font-size: 18px;
+}
+#message .message3 .QandA .answer {
+  display: flex;
+  align-items: flex-start;
+}
+#message .message3 .QandA .question img,
+#message .message3 .QandA .answer img {
+  margin-right: 1rem;
+  width: 47px;
+  height: auto;
+}
+
+
+/*--------------------------------------------
+
+ 会社の取り組み
+
+--------------------------------------------*/
+#effort .kvBox{
+  background-image: url(../img/company/effortTop.png);
+}
+#effort .effortInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+#effort .effortInner li {
+  width: 50%;
+}
+
+#effort .effortInner .effortText01 h3,
+#effort .effortInner .effortText02 h3 {
+  font-size: 34px;
+  margin-bottom: 2rem;
+}
+#effort .effortInner .effortText01 {
+  padding-left: calc((100vw - 1200px)/2);
+  padding-right: 4%;
+}
+#effort .effortInner .effortText02 {
+  padding-right: calc((100vw - 1200px)/2);
+  padding-left: 4%;
+}
+
+
+/*--------------------------------------------
+
+ 働く環境 
+
+--------------------------------------------*/
+#environment .kvBox{
+    background-image: url(../img/culture/environmentTop.jpg);
+  }
+  #environment .environmentInner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  
+  #environment .environmentInner li {
+    width: 50%;
+  }
+  #environment .environmentInner .environmentText01 {
+    padding-left: calc((100vw - 1200px)/2);
+    padding-right: 4%;
+  }
+  #environment .environmentInner .environmentText01 h3,
+  #environment .environmentInner .environmentText02 h3 {
+    font-size: 34px;
+    margin-bottom: 2rem;
+  }
+  #environment .environmentInner .environmentText02 {
+    padding-right: calc((100vw - 1200px)/2);
+    padding-left: 4%;
+  }
+  #environment .environmentDirection {
+    margin: 4rem auto;
+    display: flex;
+    width: 1200px;
+    justify-content: space-around;
+    align-items: center;
+  }
+  #environment .environmentDirection a {
+    background-color: #363636;
+    color: #fff;
+    padding: 1.5rem 4.5rem 2rem 1rem;
+    font-size: 20px;
+    letter-spacing: normal;
+    display: block;
+    text-align: center;
+    width: 30%;
+    position: relative;
+  }
+  #environment .environmentDirection a::before {
+    display: block;
+    content: '';
+    position: absolute;
+    top: 42px;
+    right: 42px;
+    width: 120px;
+    height: 36px;
+    background-image: url(../img/arrow.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100px auto;
+  }
+  #environment .environmentDirection a:hover {
+    background-color: #C62421;
+    transition: 0.3s;
+  }
+
+/*--------------------------------------------
+
+数字で見る3AC
+
+--------------------------------------------*/
+#number .kvBox{
+    background-image: url(../img/culture/numberTop.jpg);
+}
+#number .kvBox,#entry .kvBox,#message .kvBox {
+    position: relative;
+    height: 360px;
+    width: 100%;
+    padding-top:80px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+}
+#number .kvBox::before,#message .kvBox::before{
+        /* 透過した黒を重ねる */
+        background-color: rgba(217,38,25,0.85);
+        /* どの範囲に重ねるかを指定 */
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        content: ' ';
+    }
+#number .kvScreen,#entry .kvScreen {
+    position: absolute;
+    left: 50%;
+    top: 63%;
+    transform: translateY(-63%) translateX(-50%);
+    width: 100%;
+    }
+
+/* グリッド部分 */
+ #number .gridarea{
+    max-width:1200px;
+    width:85%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(7, 264px);
+    gap:.8rem; 
+ }
+ #number .shortrow{
+    grid-template-rows: repeat(6, 264px);
+ }
+ #number .gridarea > div {
+     border:solid 4px #D92619; 
+     text-align: center;
+     padding: 1rem;
+     position: relative;
+ }
+ #number .gridarea div .iconBox{
+     position: absolute;
+     top:10%;
+     z-index: -1;
+ }
+ #number .gridarea div .iconBox i{
+    color:#FFD8D5;
+    /* width:10rem; */
+}
+ #number .gridarea div .numberBox{
+    z-index: 10;
+}
+ #number .gridarea div p.itemName{
+    border-bottom:solid 1px #212121; 
+    font-size: 24px;
+    font-weight: bold;
+ }
+
+ #number .gridarea div p.itemName{
+    display :inline-block;
+    border-bottom:solid 2px #212121; 
+    font-size: 24px;
+    font-weight: bold;
+ }
+ #number .gridarea .flexGrid {
+     display: flex;
+     justify-content: space-between;
+
+ }
+
+ #number .gridarea .bigGrid{
+    padding: 3rem;
+ }
+ #number .gridarea .bigGrid{
+    padding: 3rem;
+ }
+ .gridarea .leftBox{
+    text-align: left;
+    width:65%;
+    /* margin-right: .5rem; */
+ }
+ .numberInfo{
+     margin:1rem 0;;
+ }
+
+ .gridarea .leftBox p{
+     text-align: left;   
+ }
+ .numberInfo span{
+    font-size: 1.1em;
+    font-weight: bold;
+ }
+ .numberInfo span.redem{
+     font-size: 1.5em;
+     color:#c33119;
+  }
+
+ #number .gridarea div p.itemNumber{
+    font-size: 40px;
+    font-weight: 900;
+    max-height: 136px;
+    line-height: 1.1;
+    padding-top: 10px;
+    text-align: center;
+    margin-bottom: 1rem;
+ }
+ #number .gridarea div p.itemNumberSmall{
+    font-size: 26px;
+    font-weight: 900;
+    max-height: 136px;
+    line-height: 1;
+    padding-top: 10px;
+    text-align: center;
+    margin-bottom: 1rem;
+ }
+ #number .gridarea div p.itemNumberBig{
+    font-size: 48px;
+    font-weight: 900;
+    max-height: 138px;
+ }
+
+ #number .gridarea img.numberPhoto{
+    max-height: 220px;
+    margin: 1rem 0;
+ }
+ #number .gridarea img.numberPhoto02{
+    max-height: 360px;
+    /* margin: 1rem 0; */
+ }
+ #number .gridarea img.numberImg{
+    max-height: 160px;
+    margin: 1.5rem 0;
+ }
+
+ #number .gridarea div p.itemNumber span,
+ #number .gridarea div p.itemNumberBig span,
+ #number .gridarea div p.itemNumberSmall span{
+ font-size: 2.4em;
+    font-family: 'Roboto';
+    color: #c33119;
+    letter-spacing: normal;
+ }
+
+ @media screen and (max-width:1122px) { 
+    #number .gridarea div p.itemName{
+        font-size: 20px;
+     }
+     #number .gridarea div p.itemNumber {
+        font-size: 28px;
+        max-height:160px;
+    }
+    #number .gridarea div p.itemNumberSmall {
+        font-size: 20px;
+        max-height:160px;
+    }
+    #number .gridarea div p.itemNumberBig {
+        font-size: 40px;
+    }
+}
+
+.kigyoGrid .item1,
+.SeidoGrid .item1,
+.SeidoGrid .item14
+{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+
+.kigyoGrid .item3,
+.kigyoGrid .item8{
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+.kigyoGrid .item4{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+.kigyoGrid .item7{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 5;
+    grid-row-end: 7;
+}
+.kigyoGrid .item13{
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 7;
+    grid-row-end: 9;
+}
+.SeidoGrid .item2{
+
+}
+.SeidoGrid .item5{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+.SeidoGrid .item6{
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+.SeidoGrid .item9{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 5;
+    grid-row-end: 7;
+}
+.SeidoGrid .item13{
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.JobGrid .item1{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+.JobGrid .item4{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.JobGrid .item7{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 6;
+}
+.JobGrid .item8{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 4;
+    grid-row-end: 6;
+}
+.JobGrid .item9{
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 6;
+    grid-row-end: 7;
+}
+.PrivateGrid .item3{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+.PrivateGrid .item4{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+.PrivateGrid .item6{
+    grid-column-start:2;
+    grid-column-end: 4;
+}
+.PrivateGrid .item7{
+    grid-column-start:1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 6;
+}
+
+.PrivateGrid .item11{
+    grid-column-start:2;
+    grid-column-end: 4;
+}
+
+/*--------------------------------------------
+
+ キャリアアップイメージ
+
+--------------------------------------------*/
+#career .kvBox{
+    background-image: url(../img/culture/careerTop.jpg);
+}
+.youtube{
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.youtube .video_box{
+    display: flex;
+}
+.youtube .video_box div{
+   width:50%;
+}
+.youtube iframe{
+    aspect-ratio: 16 / 9;
+    width: 95%;
+    max-width: 1000px;
+    height: 100%;
+}
+.youtube h2 {
+    margin-top: 3rem;
+}
+.youtube p{
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+.aboutCareer {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+.careerupImg{
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* 一日のスケジュール */
+.routineBox{
+    background-color: white;
+    padding :2rem;
+    position: relative;
+}
+.labelBox{
+    margin-top: 3rem;    
+    text-align:center;
+    display: flex;
+    justify-content: center;
+}
+
+.tab_label{
+    border:2px solid #c33119;
+    padding: 1rem 4rem;
+    margin:1rem;
+    cursor: pointer;
+    display: inline-block;
+}
+.tab_label:hover {
+  opacity: .8;
+}
+.tab_label.active{
+    background-color: #c33119;
+    color: white;
+}
+.panel_area{
+    position: relative;
+}
+.tab_panel{
+    /* width:90%; */
+    /* margin: 0 auto; */
+    padding:40px 0; 
+    display:none;
+}
+.tab_panel.active{
+    display:block;
+}
+
+.path_container {
+    position: relative;
+    width: 90%;
+    max-width: 1170px;
+    margin: 0 auto 14rem;
+    padding: 2em 0 8rem;
+}
+.path_container::before {
+    left: 50%;
+    margin-left: -2px;
+}
+
+.timeline_block{
+  margin: 3rem 0;
+}
+.timeline_iconL {
+    width: 6rem;
+    height: 6rem;
+    position: absolute;
+    left:35%;
+    transform:translateX(-50%);
+    /* z-index: -10; */
+}
+.timeline_iconR {
+    width: 6rem;
+    height: 6rem;
+    position: absolute;
+    left:60%;
+    transform:translateX(-50%);
+    /* z-index: -10; */
+}
+
+.timeline_iconR i,
+.timeline_iconL i {
+    color: #FFD8D5;
+}
+.timeline_time {
+    width: 6rem;
+    height: 6rem;
+    position: absolute;
+    left:50%;
+    transform:translateX(-50%);
+    border:2px solid  #c33119;
+    border-radius:50%;
+}
+
+.topmargin {
+    margin-top: 30px;
+}
+
+.timeline_time p{
+  font-weight: 900;
+  font-size: 1.4rem;
+  vertical-align: middle;
+  text-align: center;
+  margin-top: 34%;
+}
+
+.timeline_brief{
+    padding:1rem 1.5rem;
+    width: 38%;
+    border-bottom: 3px solid #363636;
+}
+.timeline_brief .ttl {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+.timeline_content{
+    background-color:#363636;
+    color: white;
+    padding:1rem 1.5rem;
+    width: 35%;
+    position: relative;
+}
+.timeline_content.timeline_left::before{
+    position: absolute;
+    content: "";
+    display: inline-block;
+    top: 60px;
+    right: -25px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-left: 25px solid #363636;
+}
+
+.timeline_content.timeline_right::before{
+    position: absolute;
+    content: "";
+    display: inline-block;
+    top: 60px;
+    left: -25px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-right: 25px solid #363636;
+}
+.timeline_right {
+    margin-left: auto;
+}
+.timeline_content .ttl {
+    font-size: 1.3rem;
+    /* text-align: center; */
+    font-weight: bold;
+    margin-bottom: .5em;
+}
+.timeline_content img{
+    padding: 1rem 0;
+}
+.btnbox01 a.toperson{
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 400px;
+    width:90%;
+}
+
+#career .btnbox01{
+    margin-top:8rem;
+}
+
+.scroll-up {
+    opacity: 0; 
+    visibility: hidden;
+    transform: translateY(40px);
+    transition: all 1.5s;
+  }
+  .scroll-up.is-show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+  }
+/*--------------------------------------------
+
+教育
+
+--------------------------------------------*/
+#education .kvBox{
+    background-image: url(../img/culture/educationTop.jpg);
+}
+#education .bg_gray{
+    background-color: #f4f4f4;
+}
+#education .container{
+    padding: 3rem 0 5rem;
+}
+.edubox {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container p.dream_message{
+    display: table;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
+
+.edubox .eduitem{
+    width: 40%;
+    margin: 2.5rem;
+    padding-bottom: 1rem;
+    border-bottom: #181818 solid 2px;
+}
+.edubox .eduitem  h3{
+    font-size: 20px;
+    font-weight: bold;
+    padding-top: 2rem;
+    padding-bottom: .5rem;
+}
+/*--------------------------------------------
+
+社員を知る一覧ページ
+
+--------------------------------------------*/
+#member .kvBox{
+    background-image: url(../img/member/memberTop.jpg);
+}
+
+/* #member .container .sectionbox2 h2 {
+    font-size: 48px;
+    margin-bottom: 3rem;
+    position: relative;
+    letter-spacing: 4px;
+    font-weight: bold;
+    text-align: center;
+} */
+
+#member .container .sectionbox2 .member_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem 1.5rem;
+    justify-content: center;
+}
+
+#member .container .sectionbox2 .member_list li {
+    flex-basis: 22rem;
+    padding: 1rem;
+    transition: all .2s;
+    margin-bottom: 3rem;
+}
+
+#member .container .sectionbox2 .member_list li .imgbox {
+    overflow: hidden;
+}
+
+#member .container .sectionbox2 .member_list li .imgbox img{
+    transition:1s all;
+    width:100%;
+}
+
+#member .container .sectionbox2 .member_list li .imgbox img:hover {
+    transform:scale(1.2,1.2);
+     transition:1s all;
+}
+
+#member .container .sectionbox2 .member_list li p {
+    /* overflow-wrap:normal; */
+    font-size: 16px;
+    margin-top: 1rem;
+    line-height: 2;
+    letter-spacing: 1px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#member .container .sectionbox2 .member_list li p.name_m_top{
+    margin-top: 0px;
+}
+
+
+#member .container .sectionbox2 .member_list li span.division {
+    background-color: #C62421;
+    color: white;
+    padding: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+#member .container .sectionbox2 .member_list li span.namae {
+    font-size: 24px;   
+    margin-right: 1rem;
+    font-weight: bold;
+}
+/*--------------------------------------------
+
+社員を知る個別ページ
+
+--------------------------------------------*/
+#memberSingle p {
+    /* line-height: 2.1; */
+}
+
+#memberSingle .kvBox {
+    position: relative;
+    height: 520px;
+    width: 100%;
+    padding-top: 5rem;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+}
+
+#memberSingle .kvBox::before {
+    background-color: transparent;
+}
+
+#memberSingle .kvBox .kvScreen {
+    position: absolute;
+    left: 50%;
+    top: 60%;
+    transform: translateY(-60%) translateX(-50%);
+    width: 1000px;
+    text-align: left;
+    color: white;
+    text-shadow: 2px 2px 6px #333;
+}
+
+#memberSingle .member1 {
+    background-image: url(../img/member/member1_FV.jpg);
+}
+#memberSingle .member2 {
+    background-image: url(../img/member/member2_FV.jpg);
+}
+#memberSingle .member3 {
+    background-image: url(../img/member/member3_FV.jpg);
+}
+#memberSingle .member4 {
+    background-image: url(../img/member/member4_FV.jpg);
+}
+#memberSingle .member5 {
+    background-image: url(../img/member/member5_FV.jpg);
+}
+#memberSingle .member6 {
+    background-image: url(../img/member/member6_FV.jpg);
+}
+#memberSingle .member7 {
+    background-image: url(../img/member/member7_FV.jpg);
+}
+#memberSingle .member8 {
+    background-image: url(../img/member/member8_FV.jpg);
+}
+#memberSingle .member9 {
+    background-image: url(../img/member/member9_FV.jpg);
+}
+#memberSingle .member10 {
+    background-image: url(../img/member/member10_FV.jpg);
+}
+#memberSingle .member11 {
+    background-image: url(../img/member/member11_FV.jpg);
+}
+#memberSingle .member12 {
+    background-image: url(../img/member/member12_FV.jpg);
+}
+
+#memberSingle .kvBox .kvScreen .kvTopMessage p {
+    font-size: 32px;
+}
+
+#memberSingle .kvBox .kvScreen .kvTopMessage .narrow {
+    line-height: 1.3em;
+}
+
+#memberSingle .kvBox .kvScreen .kvTopMessage h1 {
+    font-size: 64px;
+    margin-top: 3rem;
+    text-align: left;
+    line-height: 1em;
+}
+
+#memberSingle h3 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 2rem 0;
+}
+
+#memberSingle .left {
+    text-align: left;
+}
+
+#memberSingle .profile {
+    text-align: center;
+    margin-bottom: 8rem;
+}
+
+#memberSingle .profile .pfBox {
+    max-width: 70%;
+    margin: 0 auto;
+    padding: 2rem;
+    border: 1px solid red;
+}
+
+#memberSingle .profile .pfBox dl {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+#memberSingle .profile .pfBox dl dt {
+    font-size: 24px;
+    font-weight: normal
+}
+
+#memberSingle .profile .pfBox dl dd {
+    margin-bottom: 1.5rem;
+}
+
+#memberSingle .interview .q_ttl {
+    font-size: 20px;
+    margin-bottom: 1.5rem;
+}
+
+#memberSingle .interview .firstBox {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 0;
+}
+
+#memberSingle .interview .firstBox .img2Box {
+    width: 40%;
+}
+
+#memberSingle .interview .firstBox .question3Box {
+    width: 50%;
+}
+
+#memberSingle .interview .firstBox img {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+#memberSingle .interview .firstBox .qBox {
+    padding: 0 2rem;
+    margin-bottom: 6rem;
+}
+
+#memberSingle .interview .txtArea {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#memberSingle .interview .hobbyBox {
+    padding: 4rem;
+    margin-bottom: 6rem;
+    background-color: rgb(33, 33, 33);
+}
+
+#memberSingle .interview .hobbyBox .qBox {
+    width: 50%;
+}
+
+#memberSingle .interview .hobbyBox .imgBox {
+    width: 40%;
+}
+
+#memberSingle .interview .hobbyBox img {
+    width: 100%;
+}
+
+#memberSingle .interview .hobbyBox .ansTxt {
+    padding-right: 3rem;
+}
+
+#memberSingle .interview .mokuhyoBox {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 8rem;
+   
+}
+
+#memberSingle .interview .mokuhyoBox img {
+    width: 100%;
+    margin-bottom: 4rem;
+    height: 350px;
+    object-fit: cover;
+}
+
+#memberSingle .interview .mokuhyoBox .mokuhyo {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#memberSingle .interview .msgBox {
+    background-color: #C62421;
+    padding: 2rem 2rem 4rem 2rem;
+}
+
+#memberSingle .interview .msgBox img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#memberSingle .interview .msgBox .txtArea {
+    width: 90%;
+}
+
+#memberSingle .interview .msgBox .txtArea .flexbox {
+    align-items: center;
+}
+
+#memberSingle .interview .msgBox .txtArea p {
+    padding-right: 2rem;
+}
+
+#memberSingle .otherMember {
+    text-align: center;
+    max-width: 1200px;
+    margin: 8rem auto;
+}
+
+#memberSingle .otherMember .btn_back {
+    width: 300px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    font-weight: bold;
+}
+
+#memberSingle .otherMember .btn_back a {
+    display: block;
+    background-color: #181818;
+    padding: 1.5rem;
+    padding-right: 4.5rem;
+    font-size: 16px;
+    position: relative;
+    color: #fff;
+}
+
+#memberSingle .otherMember .btn_back a:before {
+    display: block;
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: 140px;
+    width: 160px;
+    height: 36px;
+    background-image: url(../img/arrow.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100px auto;
+}
+
+#memberSingle .otherMember .btn_back a:hover {
+    background-color: #C62421;
+    transition: 0.3s;
+}
+
+
+#memberSingle .otherMember .slider .other {
+    margin: 1.5rem;
+}
+
+#memberSingle .otherMember .slider .other p {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1;
+    margin-top: 0.5rem;
+}
+
+#memberSingle .otherMember .slider .other a .division {
+    color: #fff;
+    font-size: 0.8em;
+    font-weight: normal;
+    margin: 1rem auto;
+}
+
+#memberSingle .otherMember .slider .other a .division span {
+    background-color: #333;
+    padding: 0.5rem 1rem;
+
+}
+
+#memberSingle .otherMember .slider .other a .imgBox {
+    overflow: hidden;
+}
+
+#memberSingle .otherMember .slider .other a {
+    transition: 1s all;
+}
+
+#memberSingle .otherMember .slider .other a:hover .imgBox img {
+    transform:scale(1.2,1.2);
+    transition:1s all;
+}
+
+#memberSingle .slider {
+    position: relative;
+    width: 80%;
+    margin: 3rem auto 0;
+}
+
+.slick-prev,
+.slick-next
+{
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: 50%;
+    display: block;
+    width: 30px;
+    height: 50px;
+    padding: 0;
+    -webkit-transform: translate(0, -50%);
+    -ms-transform: translate(0, -50%);
+    transform: translate(0, -50%);
+    cursor: pointer;
+    color: transparent;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.slick-prev {
+    left: -50px;
+}
+
+.slick-next {
+    right: -50px;
+}
+
+.slick-prev:before, .slick-next:before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 0;
+    bottom: 0;
+}
+
+.slick-prev:before {
+    border-top: 3px solid #D92619; 
+    border-left: 3px solid #D92619;
+    transform: rotate(-45deg);
+}
+
+.slick-next:before {
+    border-top: 3px solid #D92619; 
+    border-right: 3px solid #D92619;
+    transform: rotate(45deg);
+}
+/*--------------------------------------------
+
+内定者の声
+
+--------------------------------------------*/
+
+#student .kvBox{
+    background-image: url(../img/student/studentTop.jpg);
+}
+
+/* #student .lightbox{
+    display: none;
+} */
+.hdr_entry_sp a {
+    background-color: #D92619;
+    color: white;
+    padding: 24px 36px;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+}
+.backred {
+    background-color: #C62421;
+    color:white;
+    padding: .5rem 2rem ;
+    font-size: 20px;   
+}
+
+.studentBox {
+    margin: 3rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.studentBox .eachStudent{
+    margin: 1rem 1.8rem;
+}
+
+
+.studentBox div{
+  width:25%;
+  margin: 2rem;
+}
+
+.studentBox div img:hover{
+  opacity: .9;
+  transform: scale(1.01,1.01);
+  transition: .5s;
+
+  }
+
+.profileimg {
+    margin-bottom: 16px;
+    width: 240px;
+}
+.profilename{
+    font-size: 16px;
+    text-align: center;
+}
+  /* ボックスの中 */
+
+.profile{
+ text-align: center;
+ /* padding-bottom: 2rem; */
+}
+h4.situmon{
+    background-color: #eeedec;
+    font-size: 18px;
+    padding: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+h4.situmon span{
+  /* font-family: 'Roboto'; */
+  letter-spacing: -1px;
+  color: #C62421;
+  font-weight: 900;    
+  font-size: 24px;    
+}
+.btnbox01 a.toyear{
+    /* margin: 0 auto; */
+    padding: 16px;
+    max-width: 400px;
+    /* width:90%; */
+}
+.flexbox_archives_btn .btnbox01 a.toyear,
+.archives_btn .btnbox01 a.toyear {
+    /* margin: 0 auto; */
+    padding: 15px;
+    max-width: 240px;
+    /* width: 90%; */
+}
+.archives_btn .btnbox01 a::after, .archives_btn .btnbox02 a::after {
+    content: '';
+    position: absolute;
+    top: 75%;
+    right: 1.1rem;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 2px;
+    background-color: white;
+    transition: 0.3s;
+}
+#student .bottomclose{
+margin-top: 16px;
+text-align: center;
+cursor: pointer;
+}
+/*--------------------------------------------
+
+募集要項
+
+--------------------------------------------*/
+  #recruit .kvBox{
+    background-image: url(../img/recruit/recruitTop.jpg);
+  }
+  #recruit h2 {
+    margin-bottom: 3rem;
+  }
+  #recruit .tab_panel h2 span{
+    font-size: 28px;
+    border-bottom: 8px solid #c33119;
+  }
+
+  .tab_panel__pr{
+    margin: 0 0 5rem;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 2;
+  }
+
+  #recruit .recruit_inner {
+    display: table-row;
+    width: 100%;
+  }
+  #recruit .recruit_firstchild dt,
+  #recruit .recruit_firstchild dd {
+    border-top: 1px solid #c8c8c8;
+  }
+  #recruit .recruit_inner dt {
+    display: table-cell;
+    padding: 2rem 1.5rem;
+    width: 22.38806%;
+    vertical-align: top;
+    font-size: 16px;
+    font-weight: bold;
+    border-bottom: 1px solid #c8c8c8;
+    background-color: #ffebeb;
+  }
+  #recruit .recruit_inner dd {
+    display: table-cell;
+    padding: 2rem 1.5rem;
+    font-size: 16px;
+    vertical-align: middle;
+    border-bottom: 1px solid #c8c8c8;
+  }
+
+  .recruit-flow{
+    padding: 2rem 0;
+    text-align: center;
+    border-bottom: 1px solid #c8c8c8;
+  }
+
+  .recruit-flow__title{
+    margin: 2rem 0;
+    font-size: 24px;
+  }
+
+  .recruit-flow__block{
+    padding: 1.5rem 1rem;
+    margin-bottom: 4rem;
+    border: 1px solid #c8c8c8;
+    font-weight: bold;
+    position: relative;
+    box-shadow: 5px 5px 7px rgba(100, 100, 100, 0.1);
+    transition: .8s ease-out;
+    transform: translateY(40px);
+    opacity: 0;
+  }
+
+  .recruit-flow__block.js__active{
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .recruit-flow__block:not(:last-of-type)::after{
+    content: "";
+    display: block;
+    width: 0;
+    height: 0;
+    border: solid;
+    border-width: 1rem 2rem 0;
+    border-color: #c33119 transparent transparent transparent;
+    position: absolute;
+    left: 50%;
+    bottom: -1.5rem;
+    transform: translate(-50%, 100%);
+  }
+
+  .recruit-flow__block span{
+    display: block;
+    margin-top: .5rem;
+    font-weight: normal;
+  }
+
+  #recruit .recruit_entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  #recruit .recruit_entry div {
+    width: 48%;
+    /* margin-bottom: 2rem; */
+  }
+  #recruit .recruit_entry p {
+    margin-bottom: 1rem;
+  }
+  #recruit .recruit_entry a {
+    display: block;
+    cursor: pointer;
+    box-shadow: 5px 7px 3px rgba(0,0,0,0.2);
+    transition: .2s;
+  }
+
+  @media (hover: hover) and (pointer: fine){
+    #recruit .recruit_entry a:hover {
+        opacity: 0.8;
+        transform: translate(3px, 5px);
+        box-shadow: none;
+      }
+  }
+
+  #recruit .accessInfo {
+    margin-bottom: 2rem;
+  }
+  #recruit .new_gra {
+    padding: 4rem 0;
+  }
+  #recruit .recruitBox {
+    margin-top: 4rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+  }
+/*--------------------------------------------
+
+エントリーページ
+
+--------------------------------------------*/
+#entry .kvBox{
+    background-image: url(../img/recruit/entryTop.jpg);
+  }
+  #entry .contactInner {
+    padding: 4rem 0;
+  }
+
+#entry .line_bnr {
+    margin: 3rem 0;
+}
+
+#entry .line_bnr .line_title {
+    margin-bottom: 2rem;
+    font-size: 24px;
+    text-align: center;
+}
+#entry .line_bnr .checkbox {
+    width: 50%;
+    margin: 2rem auto;
+
+}
+#entry .line_bnr .checkbox p{
+    margin-bottom: 8px;
+}
+#entry .line_bnr .checkbox p span{
+background: #e53935;
+    color: #ffffff;
+    padding: 0.1rem 0.4rem;
+    border-radius: 0.4rem;
+    font-size: 0.8rem;
+    margin-left: 0.5rem;
+    vertical-align: text-bottom;
+    white-space: nowrap;
+}
+
+
+#entry .line_bnr .checkbox input{
+    transform: scale(1.5);
+}
+
+#entry .line_bnr .checkbox a {
+    color: #1e88e5;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+
+#entry .line_bnr .flexbox {
+    gap: 6rem;
+}
+
+#entry .line_bnr .flexbox div {
+    width: 40%;
+}
+
+#entry .line_bnr .flexbox div a img{
+    transition: .2s;
+    box-shadow: 5px 7px 3px rgba(0,0,0,0.2);
+}
+
+@media (hover: hover) and (pointer: fine){
+    #entry .line_bnr .flexbox div a:hover img {
+        opacity: 0.8;
+        transform: translate(3px, 5px);
+        box-shadow: none;
+    }
+}
+
+/*--------------------------------------------
+
+ お問い合わせ
+
+--------------------------------------------*/
+#contact .kvBox{
+    background-image: url(../img/recruit/contactTop.jpg);
+  }
+  #contact .contactInner {
+    padding: 4rem 0;
+  }
+
+/*--------------------------------------------
+
+個人情報保護方針
+
+--------------------------------------------*/
+#p_policy .kvBox {
+    background-image: url(../img/privacyTop.jpg);
+    height: 360px;
+}
+
+#p_policy .p_policyInner {
+    padding: 4rem 0;
+}
+
+#p_policy .p_policyInner table th, .p_policyInner table td {
+    border: 1px solid;
+    padding: 10px 20px;
+}
+
+#p_policy .p_policyInner .p_policy {
+    padding-bottom: 2rem;
+}
+
+#p_policy .p_policyInner .p_policy .btm_txt {
+    text-align: right;
+    padding-bottom: 2rem;
+}
+
+#p_policy .p_policyInner .p_policy ol li {
+    margin: 1rem 0;
+}
+
+#p_policy .p_policyInner .p_policy h2 {
+    font-size: 20px;
+    margin-bottom: 1rem;
+}
+/*--------------------------------------------
+
+ 個人情報の取り扱いについて
+
+--------------------------------------------*/
+#privacy .kvBox, #contact .kvBox,
+#entry .kvBox {
+  position: relative;
+  height: 360px;
+  width: 100%;
+  padding-top: 80px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  text-align: center;
+}
+#privacy .kvBox{
+  background-image: url(../img/privacyTop.jpg);
+  
+}
+#privacy .privacyInner {
+  padding: 4rem 0;
+}
+#privacy .privacyInner h2 {
+  font-size: 28px;
+  padding-bottom: 2rem;
+}
+#privacy .privacyInner ol li {
+  list-style-type: decimal;
+  margin-left: 20px;
+  padding-bottom: 10px;
+}
+#privacy .privacyInner table th, #privacy .privacyInner table td {
+  border: 1px solid;
+  padding: 10px 20px;
+}
