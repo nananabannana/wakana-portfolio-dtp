@@ -58,7 +58,7 @@ export default function Home() {
           <div className="grid gap-6 md:grid-cols-12">
             <p className="text-[0.95rem] leading-[2] text-sub md:col-span-7">{profile.heroLead}</p>
             <div className="md:col-span-4 md:col-start-9 md:text-right">
-              <Link to="/#web" className="link-underline text-sm font-medium">
+              <Link to={`/#${categories[0].id}`} className="link-underline text-sm font-medium">
                 作品一覧を見る →
               </Link>
             </div>
@@ -160,9 +160,9 @@ export default function Home() {
             <p className="eyebrow md:col-span-4">Index</p>
             <div className="md:col-span-8">
               <h2 id="index-title" className="text-2xl font-bold md:text-[2rem]">
-                業務内容と関連する作品
+                求められるスキルと関連する作品
               </h2>
-              <p className="mt-3 text-[0.95rem] text-sub">インハウスデザイナーの業務ごとに、関連する作品をまとめました。</p>
+              <p className="mt-3 text-[0.95rem] text-sub">ブランディングとWebを中心に、スキルごとに関連する作品をまとめました。</p>
             </div>
           </div>
           <div className="md:grid md:grid-cols-12 md:gap-10">
@@ -205,6 +205,22 @@ export default function Home() {
                   <WorkCard key={w.slug} work={w} index={i} />
                 ))}
               </div>
+              {c.bridge && findWork(c.bridge.slug) && (
+                <Link
+                  to={`/works/${c.bridge.slug}`}
+                  className="group mt-16 flex items-center justify-between gap-6 border-y border-ink py-6 md:mt-20"
+                >
+                  <span>
+                    <span className="eyebrow block">Next Case</span>
+                    <span className="mt-1 block text-base font-bold md:text-lg">
+                      {c.bridge.text}：{findWork(c.bridge.slug)!.title}
+                    </span>
+                  </span>
+                  <span aria-hidden="true" className="text-xl transition-transform group-hover:translate-x-1">
+                    →
+                  </span>
+                </Link>
+              )}
             </Container>
           </section>
         );

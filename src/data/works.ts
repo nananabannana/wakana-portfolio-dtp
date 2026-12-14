@@ -29,33 +29,51 @@ import newProductCover from '@/assets/works/new-product/cover.webp';
 
 export const categories: Category[] = [
   {
-    id: 'web',
+    id: 'branding',
     number: '01',
+    label: 'Branding',
+    labelJa: 'ブランディング',
+    lead: 'ロゴ制作から、媒体をまたいでブランドを一貫させるためのルールづくりまで。',
+    bridge: { text: 'このブランドを、Webへ展開しました', slug: 'recruit-site' },
+  },
+  {
+    id: 'web',
+    number: '02',
     label: 'Web Design',
     labelJa: 'Webデザイン',
-    lead: 'コーポレートサイト・採用サイト・LPの設計から実装、公開後の運用改善まで。',
+    lead: 'ブランドや製品の情報を、Webで正しく伝える。サイト・LPの設計から実装、公開後の改善まで。',
   },
   {
     id: 'graphic',
-    number: '02',
+    number: '03',
     label: 'Graphic Design',
     labelJa: 'グラフィックデザイン',
-    lead: '商品を訴求するビジュアルと、広告・販促用クリエイティブ。',
-  },
-  {
-    id: 'branding',
-    number: '03',
-    label: 'Branding',
-    labelJa: 'ブランディング',
-    lead: 'ロゴ制作から、媒体をまたいで一貫させるためのルールづくりまで。',
+    lead: '製品を訴求するビジュアルと、ルールにもとづいた広告・販促クリエイティブ。',
   },
   {
     id: 'personal',
     number: '04',
     label: 'Personal Works',
-    labelJa: '自主制作',
-    lead: '紙媒体（DTP）への対応力を示すための自主制作です。実案件ではありません。',
+    labelJa: '自主制作｜紙からWebへ',
+    lead: '同じ製品の「カタログ」と「製品Webページ」をセットで制作した自主制作です。実案件ではありません。',
   },
+];
+
+/** カテゴリ内の表示順（ここにない作品は末尾） */
+const workOrder = [
+  'logo-guideline',
+  'recruit-site',
+  'product-lp',
+  'corporate-site',
+  'training-lp',
+  'lp-first-view',
+  'form-improvement',
+  'new-product-visual',
+  'ad-banners',
+  'flyer',
+  'ec-product-images',
+  'product-catalog',
+  'product-webpage',
 ];
 
 export const works: Work[] = [
@@ -483,10 +501,10 @@ export const works: Work[] = [
     reviewNotes: ['制作物の画像・PDFと、各項目の内容を提供いただければ掲載します。'],
   },
   {
-    slug: 'product-pamphlet',
+    slug: 'product-webpage',
     category: 'personal',
-    kind: '製品パンフレット（自主制作）',
-    title: '製品パンフレット',
+    kind: '製品Webページ（自主制作）',
+    title: '製品Webページ（カタログからの展開）',
     type: 'personal',
     published: false,
     client: null,
@@ -508,8 +526,15 @@ export const typeLabel: Record<Work['type'], string | null> = {
   unknown: null,
 };
 
+const rank = (w: Work) => {
+  const c = categories.findIndex((x) => x.id === w.category);
+  const o = workOrder.indexOf(w.slug);
+  return c * 1000 + (o === -1 ? 999 : o);
+};
+
+/** 表示する作品（カテゴリ順 → workOrder 順） */
 export function visibleWorks(review: boolean) {
-  return works.filter((w) => w.published || review);
+  return works.filter((w) => w.published || review).sort((a, b) => rank(a) - rank(b));
 }
 
 export function worksByCategory(id: Category['id'], review: boolean) {

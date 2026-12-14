@@ -7,10 +7,10 @@
 export const profile = {
   nameJa: '山本 和加奈',
   nameEn: 'Wakana Yamamoto',
-  title: 'Designer — Web / Graphic / Branding',
+  title: 'Designer — Branding / Web / Graphic',
   heroCopy: ['Webと紙、媒体をまたいで', '正しく伝わるデザインを。'],
   heroLead:
-    'Webサイト・LPの制作と公開後の運用改善を中心に、広告グラフィック、ロゴとブランドガイドラインの制作に携わってきました。製品や企業の情報を、媒体が変わっても正確に、わかりやすく届けることを大切にしています。',
+    'ロゴとブランドガイドラインの策定から、そのルールを活かしたWebサイト・LPの設計・実装、公開後の改善まで携わってきました。ブランドと製品の情報を、紙と一貫したかたちでWebでも正確に、わかりやすく届けることを大切にしています。',
   bio: [
     '2017年から営業企画職として、PR広告や商品企画、店頭用POPの企画に携わりました。',
     '2020年からはWebデザイナーとして、インハウスでWebサイト・LP・広告クリエイティブの制作、サイトの運用・更新、SEOやコンテンツマーケティングを担当。社名変更に伴うロゴのリニューアルではデザインチーフを務め、ガイドラインの策定まで行いました。',
@@ -42,20 +42,20 @@ export const profile = {
     },
   ],
   toolGroups: [
-    { label: 'Design', items: ['Figma', 'Photoshop', 'Illustrator', 'Adobe XD'] },
-    { label: 'Web', items: ['HTML / CSS', 'JavaScript', 'PHP', 'WordPress', 'Studio'] },
+    { label: 'Design', items: ['Illustrator', 'Photoshop', 'Figma', 'Adobe XD'] },
+    { label: 'Web', items: ['HTML / CSS', 'JavaScript', 'PHP', 'WordPress（CMSでの運用・更新）', 'Studio'] },
     { label: 'Print', items: ['印刷用データ作成（名刺のトンボ処理など）'] },
     { label: 'Analytics', items: ['Google Analytics 4', 'Google Search Console', 'Hotjar', 'SEO'] },
     { label: 'Other', items: ['ChatGPT などの生成AI', '英語（TOEIC 865点）'] },
   ],
   strengths: [
     {
-      title: '媒体をまたいで一貫させる',
-      body: 'ロゴとガイドラインの策定から、そのルールを採用サイトや広告へ展開するまでを経験。媒体ごとにばらつかない表現をつくります。',
+      title: 'ブランドをWebへ展開する',
+      body: 'ロゴとガイドラインを策定し、そのルールで採用サイトをゼロから構築。ブランドのルールを守りながら、Webで伝わる表現に落とし込みます。',
     },
     {
-      title: '情報を整理して伝える',
-      body: 'サイトマップや導線の設計、数字や要素をカード単位で整理するレイアウトなど、読み手が迷わない情報設計を重視しています。',
+      title: '情報を顧客の視点で整理する',
+      body: '競合調査やヒアリングをもとに、サイトマップや導線を設計。製品の特長を、読み手が知りたい順に組み立てます。',
     },
     {
       title: '実装と運用を理解した設計',
@@ -87,22 +87,25 @@ export const profile = {
   },
 };
 
-/** インハウスデザイナーの業務内容と、関連する作品の対応表 */
+/** 求められるスキルと、関連する作品の対応表（Web・ブランディングを先に） */
 export const dutyMap: { duty: string; slugs: string[]; note?: string }[] = [
-  { duty: 'Webサイトのデザイン・運用・改善', slugs: ['corporate-site', 'recruit-site', 'form-improvement'] },
-  { duty: '製品紹介ページ・LPの制作', slugs: ['product-lp', 'training-lp', 'lp-first-view'] },
+  { duty: 'ブランドルールの策定と、その範囲での一貫した表現', slugs: ['logo-guideline', 'recruit-site', 'ad-banners'] },
+  { duty: 'LP・製品Webページの情報設計・UIデザイン', slugs: ['recruit-site', 'product-lp', 'corporate-site'] },
+  { duty: '閲覧導線・情報の探しやすさの改善', slugs: ['form-improvement', 'recruit-site'] },
+  { duty: 'B2B製造業のWeb制作', slugs: ['corporate-site'] },
+  { duty: 'Illustrator・Photoshopでのグラフィック制作', slugs: ['logo-guideline', 'new-product-visual', 'ad-banners'] },
+  { duty: 'テンプレートによる品質・一貫性の維持', slugs: ['lp-first-view', 'ad-banners'] },
   {
-    duty: 'DTP・製品カタログ／パンフレット',
-    slugs: ['product-catalog', 'product-pamphlet', 'logo-guideline'],
+    duty: '製品カタログ（紙）からWebへの展開',
+    slugs: ['product-catalog', 'product-webpage'],
     note: '紙媒体の実務経験は多くないため、自主制作で取り組んでいます。',
   },
-  { duty: 'チラシなどの販促物', slugs: ['flyer', 'new-product-visual', 'ad-banners'] },
-  { duty: '企業・製品のブランディング', slugs: ['logo-guideline', 'recruit-site'] },
 ];
 
 /** レビュー表示でのみ表示する、プロフィールに関する確認事項 */
 export const profileReviewNotes = [
   'キャッチコピー・リード文・「強み」の文章は、今回の面接向けに新たに書き起こしたものです。ご自身の言葉として違和感がないか確認してください。',
+  'リード文と「強み」は、「ブランドをつくり、Webまで展開できる人」という立ち位置に合わせて書き直しました。',
   '現行サイトの「5+ Years」「3+業種」などの数値は、根拠を確認できなかったため掲載していません。',
   'InDesign は使用経験なし。名刺制作でのトンボ処理の経験を「Print」として追加しました。',
   '「TOEIC 865点」「日英翻訳・英文サイト制作に対応」は旧ポートフォリオの記載です。TOEICの取得年を確認してください。',

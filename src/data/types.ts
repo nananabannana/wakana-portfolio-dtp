@@ -83,4 +83,6 @@ export interface Category {
   label: string;
   labelJa: string;
   lead: string;
+  /** セクション末尾に出す、次の作品への導線 */
+  bridge?: { text: string; slug: string };
 }
