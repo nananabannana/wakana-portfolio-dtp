@@ -78,7 +78,7 @@ export default function HeroGallery() {
               <Link to={`/works/${work.slug}`} className="group block" aria-label={`${work.title}の詳細を見る`}>
                 <div
                   className={`flex h-[62vw] max-h-[560px] min-h-[260px] items-center justify-center overflow-hidden bg-tint sm:h-[48vw] md:h-[50vh] ${
-                    pad ? 'aspect-square p-[9%]' : ''
+                    pad ? 'aspect-[4/3] p-[10%]' : ''
                   }`}
                   style={cover.containBg ? { background: cover.containBg } : undefined}
                 >
